@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "alderlux": {"source": {"source": "github", "repo": "robhmasons/Alderlux"}}
+  },
+  "enabledPlugins": {"alderlux@alderlux": true}
+}
